@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm currently working on autoimmunity.
+My coding experience is using R only when necessary.
+I'm taking the "Cytometry in R" course to improve my workflow and analysis of high-dimensionl flow data.
